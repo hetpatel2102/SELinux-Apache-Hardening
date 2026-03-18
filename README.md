@@ -1,9 +1,13 @@
 # SELinux Access Control & Apache Hardening Lab
 
 ![Domain](https://img.shields.io/badge/Domain-Access%20Control%20%26%20MAC-2962FF?style=for-the-badge&logoColor=white)
+
 ![OS](https://img.shields.io/badge/Platform-Fedora%20%7C%20RHEL-CC0000?style=for-the-badge&logo=redhat&logoColor=white)
+
 ![Tools](https://img.shields.io/badge/Tools-SELinux%20%7C%20Apache%20%7C%20OpenSSL%20%7C%20ausearch-8E24AA?style=for-the-badge&logoColor=white)
+
 ![Mode](https://img.shields.io/badge/SELinux%20Mode-Enforcing-00C853?style=for-the-badge&logoColor=white)
+
 
 ---
 
